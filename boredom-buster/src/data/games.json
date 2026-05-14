@@ -1,0 +1,50 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "category": "Puzzle",
+    "iframeUrl": "https://play2048.co/",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "hextris",
+    "title": "Hextris",
+    "description": "Fast-paced hexagonal puzzle game inspired by Tetris.",
+    "iframeUrl": "https://hextris.io/",
+    "category": "Arcade",
+    "thumbnail": "https://images.unsplash.com/photo-1614028674026-a65e31bfd27c?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "towers-of-hanoi",
+    "title": "Towers of Hanoi",
+    "description": "Shift the rings to the end peg but never put a larger ring on a smaller one.",
+    "iframeUrl": "https://towers-of-hanoi.games/",
+    "category": "Logic",
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "stack-it",
+    "title": "Stack It",
+    "description": "A game of rhythm and timing. Stack the blocks as high as you can.",
+    "iframeUrl": "https://stack-it.io/",
+    "category": "Arcade",
+    "thumbnail": "https://images.unsplash.com/photo-1605898835373-02f741d58300?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "minesweeper",
+    "title": "Minesweeper",
+    "description": "Classic logic game where you clear a board without hitting bombs.",
+    "iframeUrl": "https://minesweeper.online/game/1",
+    "category": "Logic",
+    "thumbnail": "https://images.unsplash.com/photo-1580234811497-9df7fd2f357e?w=400&h=300&fit=crop"
+  },
+  {
+    "id": "snake",
+    "title": "Snake",
+    "description": "The classic early mobile game. Eat the apples and grow longer.",
+    "iframeUrl": "https://snake.io/",
+    "category": "Arcade",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=300&fit=crop"
+  }
+]
